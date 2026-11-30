@@ -30,6 +30,21 @@
       "symbol": "AAVEUSDT",
       "timeframe": "1D"
     },
+    "AAVEUSDT-1D-rsi-tv-regular-bullish-2026-11-14-2026-11-24": {
+      "confirmed_time": "2026-11-29",
+      "created_at": "2026-11-29",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-14",
+      "first_price": 96.92,
+      "first_rsi": 26.587226631051436,
+      "id": "AAVEUSDT-1D-rsi-tv-regular-bullish-2026-11-14-2026-11-24",
+      "kind": "regular",
+      "pivot_time": "2026-11-24",
+      "price": 92.55,
+      "rsi": 29.251615881523534,
+      "symbol": "AAVEUSDT",
+      "timeframe": "1D"
+    },
     "ADAUSDT-1D-rsi-tv-regular-bearish-2026-09-22-2026-10-05": {
       "confirmed_time": "2026-10-10",
       "created_at": "2026-10-10",
@@ -87,6 +102,21 @@
       "pivot_time": "2026-10-04",
       "price": 0.17033,
       "rsi": 62.43555188577854,
+      "symbol": "APEUSDT",
+      "timeframe": "1D"
+    },
+    "APEUSDT-1D-rsi-tv-regular-bullish-2026-11-14-2026-11-24": {
+      "confirmed_time": "2026-11-29",
+      "created_at": "2026-11-29",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-14",
+      "first_price": 0.076,
+      "first_rsi": 20.928171409863523,
+      "id": "APEUSDT-1D-rsi-tv-regular-bullish-2026-11-14-2026-11-24",
+      "kind": "regular",
+      "pivot_time": "2026-11-24",
+      "price": 0.06846,
+      "rsi": 21.46369361780785,
       "symbol": "APEUSDT",
       "timeframe": "1D"
     },
@@ -10027,6 +10057,33 @@
       "symbol": "TRXUSDT",
       "timeframe": "1D",
       "top": 0.31355
+    },
+    "TRXUSDT-1D-bearish-2026-11-23-2026-11-29": {
+      "atr": 0.005578999999999992,
+      "bos_time": "2026-11-29",
+      "bottom": 0.30554,
+      "created_at": "2026-11-29",
+      "direction": "bearish",
+      "fractal_time": "2026-11-21",
+      "id": "TRXUSDT-1D-bearish-2026-11-23-2026-11-29",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-11-23",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "TRXUSDT",
+      "timeframe": "1D",
+      "top": 0.31244
     },
     "TRXUSDT-1D-bullish-2026-09-01-2026-10-29": {
       "atr": 0.0053615,
