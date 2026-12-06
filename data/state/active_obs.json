@@ -2478,6 +2478,33 @@
       "timeframe": "1D",
       "top": 0.07664
     },
+    "ALGOUSDT-1D-bullish-2026-11-20-2026-12-05": {
+      "atr": 0.008803500000000002,
+      "bos_time": "2026-12-05",
+      "bottom": 0.07114,
+      "created_at": "2026-12-05",
+      "direction": "bullish",
+      "fractal_time": "2026-10-27",
+      "id": "ALGOUSDT-1D-bullish-2026-11-20-2026-12-05",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-11-20",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "strong BOS",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "ALGOUSDT",
+      "timeframe": "1D",
+      "top": 0.07664
+    },
     "APEUSDT-1D-bearish-2026-09-07-2026-09-15": {
       "atr": 0.007984999999999997,
       "bos_time": "2026-09-15",
@@ -4332,6 +4359,33 @@
       "direction": "bearish",
       "fractal_time": "2026-08-14",
       "id": "COMPUSDT-1D-bearish-2026-10-20-2026-12-04",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-10-20",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "strong BOS"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "COMPUSDT",
+      "timeframe": "1D",
+      "top": 29.16
+    },
+    "COMPUSDT-1D-bearish-2026-10-20-2026-12-05": {
+      "atr": 1.1844999999999994,
+      "bos_time": "2026-12-05",
+      "bottom": 21.63,
+      "created_at": "2026-12-05",
+      "direction": "bearish",
+      "fractal_time": "2026-02-06",
+      "id": "COMPUSDT-1D-bearish-2026-10-20-2026-12-05",
       "notifications": {
         "approach": false,
         "confirmed": false,
