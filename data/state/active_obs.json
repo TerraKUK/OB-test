@@ -165,6 +165,21 @@
       "symbol": "APTUSDT",
       "timeframe": "1D"
     },
+    "APTUSDT-1D-rsi-tv-regular-bullish-2026-11-20-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-20",
+      "first_price": 0.3586,
+      "first_rsi": 19.403066605551146,
+      "id": "APTUSDT-1D-rsi-tv-regular-bullish-2026-11-20-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.2864,
+      "rsi": 21.816885799232836,
+      "symbol": "APTUSDT",
+      "timeframe": "1D"
+    },
     "ARBUSDT-1D-rsi-tv-regular-bearish-2026-09-06-2026-09-18": {
       "confirmed_time": "2026-09-23",
       "created_at": "2026-09-23",
@@ -435,6 +450,21 @@
       "symbol": "CHZUSDT",
       "timeframe": "1D"
     },
+    "CHZUSDT-1D-rsi-tv-regular-bullish-2026-11-22-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-22",
+      "first_price": 0.008688,
+      "first_rsi": 19.605389498126357,
+      "id": "CHZUSDT-1D-rsi-tv-regular-bullish-2026-11-22-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.006102,
+      "rsi": 20.42744536387488,
+      "symbol": "CHZUSDT",
+      "timeframe": "1D"
+    },
     "COMPUSDT-1D-rsi-tv-regular-bearish-2026-08-21-2026-09-07": {
       "confirmed_time": "2026-09-12",
       "created_at": "2026-09-12",
@@ -493,6 +523,36 @@
       "price": 0.6177,
       "rsi": 20.933218101782273,
       "symbol": "DOTUSDT",
+      "timeframe": "1D"
+    },
+    "EGLDUSDT-1D-rsi-tv-regular-bullish-2026-11-24-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-24",
+      "first_price": 2.123,
+      "first_rsi": 19.94341046093193,
+      "id": "EGLDUSDT-1D-rsi-tv-regular-bullish-2026-11-24-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 1.592,
+      "rsi": 20.163879584336016,
+      "symbol": "EGLDUSDT",
+      "timeframe": "1D"
+    },
+    "ENAUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-21",
+      "first_price": 0.0896,
+      "first_rsi": 25.085417701883912,
+      "id": "ENAUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.0774,
+      "rsi": 26.010659554384034,
+      "symbol": "ENAUSDT",
       "timeframe": "1D"
     },
     "ENSUSDT-1D-rsi-tv-regular-bullish-2026-10-29-2026-11-08": {
@@ -630,6 +690,21 @@
       "symbol": "GALAUSDT",
       "timeframe": "1D"
     },
+    "GALAUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-21",
+      "first_price": 0.001173,
+      "first_rsi": 25.719974020445918,
+      "id": "GALAUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.001004,
+      "rsi": 29.37718432209094,
+      "symbol": "GALAUSDT",
+      "timeframe": "1D"
+    },
     "GRTUSDT-1D-rsi-tv-regular-bullish-2026-11-14-2026-11-21": {
       "confirmed_time": "2026-11-26",
       "created_at": "2026-11-26",
@@ -762,6 +837,21 @@
       "pivot_time": "2026-11-22",
       "price": 0.08558,
       "rsi": 22.425192100927518,
+      "symbol": "IMXUSDT",
+      "timeframe": "1D"
+    },
+    "IMXUSDT-1D-rsi-tv-regular-bullish-2026-11-22-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-22",
+      "first_price": 0.08558,
+      "first_rsi": 22.42519210041266,
+      "id": "IMXUSDT-1D-rsi-tv-regular-bullish-2026-11-22-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.06757,
+      "rsi": 22.954530650762123,
       "symbol": "IMXUSDT",
       "timeframe": "1D"
     },
@@ -1185,6 +1275,21 @@
       "symbol": "SEIUSDT",
       "timeframe": "1D"
     },
+    "SEIUSDT-1D-rsi-tv-regular-bullish-2026-11-24-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-24",
+      "first_price": 0.0324,
+      "first_rsi": 24.23218790957931,
+      "id": "SEIUSDT-1D-rsi-tv-regular-bullish-2026-11-24-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.02608,
+      "rsi": 26.503867001684355,
+      "symbol": "SEIUSDT",
+      "timeframe": "1D"
+    },
     "SHIBUSDT-1D-rsi-tv-regular-bullish-2026-11-14-2026-11-20": {
       "confirmed_time": "2026-11-25",
       "created_at": "2026-11-25",
@@ -1257,6 +1362,21 @@
       "pivot_time": "2026-11-08",
       "price": 0.03466,
       "rsi": 35.8721355509159,
+      "symbol": "SUSDT",
+      "timeframe": "1D"
+    },
+    "SUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-21",
+      "first_price": 0.02504,
+      "first_rsi": 26.56624199566015,
+      "id": "SUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.021,
+      "rsi": 26.570606784118425,
       "symbol": "SUSDT",
       "timeframe": "1D"
     },
@@ -1392,6 +1512,21 @@
       "pivot_time": "2026-11-21",
       "price": 0.1112,
       "rsi": 22.077776123335923,
+      "symbol": "WIFUSDT",
+      "timeframe": "1D"
+    },
+    "WIFUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04": {
+      "confirmed_time": "2026-12-09",
+      "created_at": "2026-12-09",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-21",
+      "first_price": 0.1112,
+      "first_rsi": 22.07777612233147,
+      "id": "WIFUSDT-1D-rsi-tv-regular-bullish-2026-11-21-2026-12-04",
+      "kind": "regular",
+      "pivot_time": "2026-12-04",
+      "price": 0.1043,
+      "rsi": 32.62656031388097,
       "symbol": "WIFUSDT",
       "timeframe": "1D"
     },
