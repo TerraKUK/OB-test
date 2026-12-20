@@ -525,6 +525,21 @@
       "symbol": "COMPUSDT",
       "timeframe": "1D"
     },
+    "CRVUSDT-1D-rsi-tv-regular-bullish-2026-12-07-2026-12-14": {
+      "confirmed_time": "2026-12-19",
+      "created_at": "2026-12-19",
+      "direction": "bullish",
+      "first_pivot_time": "2026-12-07",
+      "first_price": 0.1261,
+      "first_rsi": 16.079383859817725,
+      "id": "CRVUSDT-1D-rsi-tv-regular-bullish-2026-12-07-2026-12-14",
+      "kind": "regular",
+      "pivot_time": "2026-12-14",
+      "price": 0.1143,
+      "rsi": 17.687856648623338,
+      "symbol": "CRVUSDT",
+      "timeframe": "1D"
+    },
     "DOGEUSDT-1D-rsi-tv-regular-bullish-2026-11-14-2026-11-20": {
       "confirmed_time": "2026-11-25",
       "created_at": "2026-11-25",
@@ -1047,6 +1062,21 @@
       "pivot_time": "2026-11-20",
       "price": 8.238,
       "rsi": 28.553332293815046,
+      "symbol": "LINKUSDT",
+      "timeframe": "1D"
+    },
+    "LINKUSDT-1D-rsi-tv-regular-bullish-2026-12-05-2026-12-14": {
+      "confirmed_time": "2026-12-19",
+      "created_at": "2026-12-19",
+      "direction": "bullish",
+      "first_pivot_time": "2026-12-05",
+      "first_price": 6.861,
+      "first_rsi": 24.18478846615524,
+      "id": "LINKUSDT-1D-rsi-tv-regular-bullish-2026-12-05-2026-12-14",
+      "kind": "regular",
+      "pivot_time": "2026-12-14",
+      "price": 6.756,
+      "rsi": 28.456917999264817,
       "symbol": "LINKUSDT",
       "timeframe": "1D"
     },
@@ -1602,6 +1632,21 @@
       "pivot_time": "2026-11-02",
       "price": 0.11881,
       "rsi": 36.24048399344918,
+      "symbol": "USELESSUSDT",
+      "timeframe": "1D"
+    },
+    "USELESSUSDT-1D-rsi-tv-regular-bullish-2026-11-20-2026-12-14": {
+      "confirmed_time": "2026-12-19",
+      "created_at": "2026-12-19",
+      "direction": "bullish",
+      "first_pivot_time": "2026-11-20",
+      "first_price": 0.07335,
+      "first_rsi": 31.3488341011835,
+      "id": "USELESSUSDT-1D-rsi-tv-regular-bullish-2026-11-20-2026-12-14",
+      "kind": "regular",
+      "pivot_time": "2026-12-14",
+      "price": 0.07125,
+      "rsi": 41.66478882983403,
       "symbol": "USELESSUSDT",
       "timeframe": "1D"
     },
