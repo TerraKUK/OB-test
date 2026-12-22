@@ -1455,6 +1455,21 @@
       "symbol": "SOLUSDT",
       "timeframe": "1D"
     },
+    "SOLUSDT-1D-rsi-tv-regular-bullish-2026-12-05-2026-12-16": {
+      "confirmed_time": "2026-12-21",
+      "created_at": "2026-12-21",
+      "direction": "bullish",
+      "first_pivot_time": "2026-12-05",
+      "first_price": 52.97,
+      "first_rsi": 19.982569038450535,
+      "id": "SOLUSDT-1D-rsi-tv-regular-bullish-2026-12-05-2026-12-16",
+      "kind": "regular",
+      "pivot_time": "2026-12-16",
+      "price": 52.94,
+      "rsi": 27.920427343785278,
+      "symbol": "SOLUSDT",
+      "timeframe": "1D"
+    },
     "SUIUSDT-1D-rsi-tv-regular-bearish-2026-09-21-2026-09-27": {
       "confirmed_time": "2026-10-02",
       "created_at": "2026-10-02",
@@ -3361,6 +3376,33 @@
       "symbol": "ATOMUSDT",
       "timeframe": "1D",
       "top": 1.194
+    },
+    "ATOMUSDT-1D-bearish-2026-12-19-2026-12-21": {
+      "atr": 0.06599999999999998,
+      "bos_time": "2026-12-21",
+      "bottom": 0.957,
+      "created_at": "2026-12-21",
+      "direction": "bearish",
+      "fractal_time": "2026-12-18",
+      "id": "ATOMUSDT-1D-bearish-2026-12-19-2026-12-21",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "ATOMUSDT",
+      "timeframe": "1D",
+      "top": 1.001
     },
     "ATOMUSDT-1D-bullish-2026-08-01-2026-10-09": {
       "atr": 0.13320000000000004,
@@ -8809,6 +8851,33 @@
       "timeframe": "1D",
       "top": 0.16075
     },
+    "OPUSDT-1D-bearish-2026-12-17-2026-12-21": {
+      "atr": 0.0051400000000000005,
+      "bos_time": "2026-12-21",
+      "bottom": 0.06363,
+      "created_at": "2026-12-21",
+      "direction": "bearish",
+      "fractal_time": "2026-12-09",
+      "id": "OPUSDT-1D-bearish-2026-12-17-2026-12-21",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-17",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "OPUSDT",
+      "timeframe": "1D",
+      "top": 0.06753
+    },
     "OPUSDT-1D-bullish-2026-08-18-2026-09-18": {
       "atr": 0.008531,
       "bos_time": "2026-09-18",
@@ -9404,6 +9473,33 @@
       "symbol": "POLUSDT",
       "timeframe": "1D",
       "top": 0.09761
+    },
+    "POLUSDT-1D-bearish-2026-12-19-2026-12-21": {
+      "atr": 0.0038385000000000003,
+      "bos_time": "2026-12-21",
+      "bottom": 0.05988,
+      "created_at": "2026-12-21",
+      "direction": "bearish",
+      "fractal_time": "2026-12-16",
+      "id": "POLUSDT-1D-bearish-2026-12-19-2026-12-21",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "POLUSDT",
+      "timeframe": "1D",
+      "top": 0.06131
     },
     "PUMPUSDT-1D-bearish-2026-10-04-2026-11-14": {
       "atr": 0.0003918,
@@ -12931,6 +13027,33 @@
       "symbol": "XLMUSDT",
       "timeframe": "1D",
       "top": 0.12796
+    },
+    "XLMUSDT-1D-bearish-2026-12-17-2026-12-21": {
+      "atr": 0.00818,
+      "bos_time": "2026-12-21",
+      "bottom": 0.11347,
+      "created_at": "2026-12-21",
+      "direction": "bearish",
+      "fractal_time": "2026-12-16",
+      "id": "XLMUSDT-1D-bearish-2026-12-17-2026-12-21",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-17",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "XLMUSDT",
+      "timeframe": "1D",
+      "top": 0.12299
     },
     "XLMUSDT-1D-bullish-2026-08-18-2026-09-21": {
       "atr": 0.011450000000000005,
