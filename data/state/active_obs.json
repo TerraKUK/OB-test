@@ -6187,6 +6187,33 @@
       "timeframe": "1D",
       "top": 0.002023
     },
+    "GALAUSDT-1D-bearish-2026-12-19-2026-12-22": {
+      "atr": 0.00010609999999999999,
+      "bos_time": "2026-12-22",
+      "bottom": 0.000974,
+      "created_at": "2026-12-22",
+      "direction": "bearish",
+      "fractal_time": "2026-12-18",
+      "id": "GALAUSDT-1D-bearish-2026-12-19-2026-12-22",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "GALAUSDT",
+      "timeframe": "1D",
+      "top": 0.001021
+    },
     "GALAUSDT-1D-bullish-2026-08-18-2026-10-02": {
       "atr": 0.00019620000000000003,
       "bos_time": "2026-10-02",
