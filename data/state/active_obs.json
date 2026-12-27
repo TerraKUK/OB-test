@@ -1155,6 +1155,21 @@
       "symbol": "ONDOUSDT",
       "timeframe": "1D"
     },
+    "ONDOUSDT-1D-rsi-tv-regular-bullish-2026-12-05-2026-12-21": {
+      "confirmed_time": "2026-12-26",
+      "created_at": "2026-12-26",
+      "direction": "bullish",
+      "first_pivot_time": "2026-12-05",
+      "first_price": 0.2038,
+      "first_rsi": 20.120509949917846,
+      "id": "ONDOUSDT-1D-rsi-tv-regular-bullish-2026-12-05-2026-12-21",
+      "kind": "regular",
+      "pivot_time": "2026-12-21",
+      "price": 0.1461,
+      "rsi": 20.56504847302587,
+      "symbol": "ONDOUSDT",
+      "timeframe": "1D"
+    },
     "OPUSDT-1D-rsi-tv-regular-bearish-2026-09-22-2026-10-05": {
       "confirmed_time": "2026-10-10",
       "created_at": "2026-10-10",
@@ -1182,6 +1197,21 @@
       "pivot_time": "2026-12-05",
       "price": 0.05489,
       "rsi": 26.92721758438057,
+      "symbol": "OPUSDT",
+      "timeframe": "1D"
+    },
+    "OPUSDT-1D-rsi-tv-regular-bullish-2026-12-14-2026-12-21": {
+      "confirmed_time": "2026-12-26",
+      "created_at": "2026-12-26",
+      "direction": "bullish",
+      "first_pivot_time": "2026-12-14",
+      "first_price": 0.0587,
+      "first_rsi": 30.11984587297981,
+      "id": "OPUSDT-1D-rsi-tv-regular-bullish-2026-12-14-2026-12-21",
+      "kind": "regular",
+      "pivot_time": "2026-12-21",
+      "price": 0.05769,
+      "rsi": 32.947998022408896,
       "symbol": "OPUSDT",
       "timeframe": "1D"
     },
@@ -1258,6 +1288,21 @@
       "price": 0.002037,
       "rsi": 31.115893543791742,
       "symbol": "PUMPUSDT",
+      "timeframe": "1D"
+    },
+    "QNTUSDT-1D-rsi-tv-regular-bearish-2026-12-03-2026-12-19": {
+      "confirmed_time": "2026-12-24",
+      "created_at": "2026-12-24",
+      "direction": "bearish",
+      "first_pivot_time": "2026-12-03",
+      "first_price": 57.36,
+      "first_rsi": 80.68561148160506,
+      "id": "QNTUSDT-1D-rsi-tv-regular-bearish-2026-12-03-2026-12-19",
+      "kind": "regular",
+      "pivot_time": "2026-12-19",
+      "price": 68.2,
+      "rsi": 76.38966090490942,
+      "symbol": "QNTUSDT",
       "timeframe": "1D"
     },
     "QTUMUSDT-1D-rsi-tv-regular-bearish-2026-08-21-2026-09-13": {
@@ -8260,6 +8305,33 @@
       "symbol": "MANAUSDT",
       "timeframe": "1D",
       "top": 0.05673
+    },
+    "MANAUSDT-1D-bearish-2026-12-19-2026-12-26": {
+      "atr": 0.0021605,
+      "bos_time": "2026-12-26",
+      "bottom": 0.0498,
+      "created_at": "2026-12-26",
+      "direction": "bearish",
+      "fractal_time": "2026-12-15",
+      "id": "MANAUSDT-1D-bearish-2026-12-19-2026-12-26",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "MANAUSDT",
+      "timeframe": "1D",
+      "top": 0.05132
     },
     "MANAUSDT-1D-bullish-2026-06-30-2026-09-19": {
       "atr": 0.0036915000000000003,
