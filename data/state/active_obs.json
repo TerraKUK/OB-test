@@ -915,6 +915,21 @@
       "symbol": "IMXUSDT",
       "timeframe": "1D"
     },
+    "IMXUSDT-1D-rsi-tv-regular-bullish-2026-12-15-2026-12-22": {
+      "confirmed_time": "2026-12-27",
+      "created_at": "2026-12-27",
+      "direction": "bullish",
+      "first_pivot_time": "2026-12-15",
+      "first_price": 0.06616,
+      "first_rsi": 22.853271532686065,
+      "id": "IMXUSDT-1D-rsi-tv-regular-bullish-2026-12-15-2026-12-22",
+      "kind": "regular",
+      "pivot_time": "2026-12-22",
+      "price": 0.06194,
+      "rsi": 30.659716892456743,
+      "symbol": "IMXUSDT",
+      "timeframe": "1D"
+    },
     "INJUSDT-1D-rsi-tv-regular-bearish-2026-09-19-2026-09-25": {
       "confirmed_time": "2026-09-30",
       "created_at": "2026-09-30",
@@ -3448,6 +3463,33 @@
       "symbol": "ATOMUSDT",
       "timeframe": "1D",
       "top": 1.001
+    },
+    "ATOMUSDT-1D-bearish-2026-12-25-2026-12-27": {
+      "atr": 0.04565499999999998,
+      "bos_time": "2026-12-27",
+      "bottom": 0.954,
+      "created_at": "2026-12-27",
+      "direction": "bearish",
+      "fractal_time": "2026-12-24",
+      "id": "ATOMUSDT-1D-bearish-2026-12-25-2026-12-27",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-25",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "ATOMUSDT",
+      "timeframe": "1D",
+      "top": 0.9766
     },
     "ATOMUSDT-1D-bullish-2026-08-01-2026-10-09": {
       "atr": 0.13320000000000004,
@@ -8332,6 +8374,33 @@
       "symbol": "MANAUSDT",
       "timeframe": "1D",
       "top": 0.05132
+    },
+    "MANAUSDT-1D-bearish-2026-12-22-2026-12-27": {
+      "atr": 0.002188,
+      "bos_time": "2026-12-27",
+      "bottom": 0.04654,
+      "created_at": "2026-12-27",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "MANAUSDT-1D-bearish-2026-12-22-2026-12-27",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-22",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "MANAUSDT",
+      "timeframe": "1D",
+      "top": 0.04816
     },
     "MANAUSDT-1D-bullish-2026-06-30-2026-09-19": {
       "atr": 0.0036915000000000003,
