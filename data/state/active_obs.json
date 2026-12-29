@@ -3129,6 +3129,33 @@
       "timeframe": "1D",
       "top": 0.8446
     },
+    "APTUSDT-1D-bearish-2026-12-24-2026-12-28": {
+      "atr": 0.021204999999999998,
+      "bos_time": "2026-12-28",
+      "bottom": 0.3464,
+      "created_at": "2026-12-28",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "APTUSDT-1D-bearish-2026-12-24-2026-12-28",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-24",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "APTUSDT",
+      "timeframe": "1D",
+      "top": 0.366
+    },
     "APTUSDT-1D-bullish-2026-08-30-2026-09-18": {
       "atr": 0.04889500000000001,
       "bos_time": "2026-09-18",
@@ -3186,6 +3213,33 @@
       "symbol": "APTUSDT",
       "timeframe": "1D",
       "top": 0.589
+    },
+    "ARBUSDT-1D-bearish-2026-12-24-2026-12-28": {
+      "atr": 0.007431,
+      "bos_time": "2026-12-28",
+      "bottom": 0.10737,
+      "created_at": "2026-12-28",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "ARBUSDT-1D-bearish-2026-12-24-2026-12-28",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-24",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "ARBUSDT",
+      "timeframe": "1D",
+      "top": 0.11358
     },
     "ARBUSDT-1D-bullish-2026-09-13-2026-09-18": {
       "atr": 0.022804000000000005,
@@ -5497,6 +5551,33 @@
       "symbol": "DOTUSDT",
       "timeframe": "1D",
       "top": 0.6836
+    },
+    "DOTUSDT-1D-bearish-2026-12-19-2026-12-28": {
+      "atr": 0.033319999999999995,
+      "bos_time": "2026-12-28",
+      "bottom": 0.5836,
+      "created_at": "2026-12-28",
+      "direction": "bearish",
+      "fractal_time": "2026-12-14",
+      "id": "DOTUSDT-1D-bearish-2026-12-19-2026-12-28",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "DOTUSDT",
+      "timeframe": "1D",
+      "top": 0.601
     },
     "EGLDUSDT-1D-bearish-2026-10-13-2026-10-22": {
       "atr": 0.24334999999999987,
