@@ -9379,6 +9379,33 @@
       "top": 0.123,
       "touched_at": "2026-10-18T18:01:30.703887+00:00"
     },
+    "OPUSDT-1D-bullish-2026-12-21-2026-12-30": {
+      "atr": 0.0038790000000000005,
+      "bos_time": "2026-12-30",
+      "bottom": 0.05769,
+      "created_at": "2026-12-30",
+      "direction": "bullish",
+      "fractal_time": "2026-12-19",
+      "id": "OPUSDT-1D-bullish-2026-12-21-2026-12-30",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-21",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "strong BOS",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "OPUSDT",
+      "timeframe": "1D",
+      "top": 0.05973
+    },
     "PEPEUSDT-1D-bullish-2026-07-01-2026-09-21": {
       "atr": 3.1645e-07,
       "bos_time": "2026-09-21",
@@ -13439,6 +13466,33 @@
       "timeframe": "1D",
       "top": 0.12299
     },
+    "XLMUSDT-1D-bearish-2026-12-24-2026-12-30": {
+      "atr": 0.0058515,
+      "bos_time": "2026-12-30",
+      "bottom": 0.11528,
+      "created_at": "2026-12-30",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "XLMUSDT-1D-bearish-2026-12-24-2026-12-30",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-24",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "XLMUSDT",
+      "timeframe": "1D",
+      "top": 0.1215
+    },
     "XLMUSDT-1D-bullish-2026-08-18-2026-09-21": {
       "atr": 0.011450000000000005,
       "bos_time": "2026-09-21",
@@ -13749,6 +13803,34 @@
       "symbol": "ZECUSDT",
       "timeframe": "1D",
       "top": 771.17
+    },
+    "ZECUSDT-1D-bullish-2026-12-15-2026-12-30": {
+      "atr": 75.5735,
+      "bos_time": "2026-12-30",
+      "bottom": 595.05,
+      "created_at": "2026-12-30",
+      "direction": "bullish",
+      "fractal_time": "2026-11-17",
+      "id": "ZECUSDT-1D-bullish-2026-12-15-2026-12-30",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-15",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "strong BOS",
+        "compact zone"
+      ],
+      "score": 5,
+      "status": "armed",
+      "symbol": "ZECUSDT",
+      "timeframe": "1D",
+      "top": 633.01
     }
   }
 }
