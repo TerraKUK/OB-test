@@ -3241,6 +3241,33 @@
       "timeframe": "1D",
       "top": 0.11358
     },
+    "ARBUSDT-1D-bearish-2026-12-24-2027-01-01": {
+      "atr": 0.007559999999999999,
+      "bos_time": "2027-01-01",
+      "bottom": 0.10737,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-14",
+      "id": "ARBUSDT-1D-bearish-2026-12-24-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-24",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "ARBUSDT",
+      "timeframe": "1D",
+      "top": 0.11358
+    },
     "ARBUSDT-1D-bullish-2026-09-13-2026-09-18": {
       "atr": 0.022804000000000005,
       "bos_time": "2026-09-18",
@@ -3662,6 +3689,33 @@
       "symbol": "AVAXUSDT",
       "timeframe": "1D",
       "top": 5.981
+    },
+    "AVAXUSDT-1D-bearish-2026-12-19-2027-01-01": {
+      "atr": 0.27394999999999997,
+      "bos_time": "2027-01-01",
+      "bottom": 6.054,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-15",
+      "id": "AVAXUSDT-1D-bearish-2026-12-19-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "AVAXUSDT",
+      "timeframe": "1D",
+      "top": 6.213
     },
     "AVAXUSDT-1D-bearish-2026-12-24-2026-12-29": {
       "atr": 0.2649499999999999,
@@ -4464,6 +4518,33 @@
       "timeframe": "1D",
       "top": 3.517e-06
     },
+    "BONKUSDT-1D-bearish-2026-12-25-2027-01-01": {
+      "atr": 1.0790000000000002e-07,
+      "bos_time": "2027-01-01",
+      "bottom": 1.979e-06,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "BONKUSDT-1D-bearish-2026-12-25-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-25",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "BONKUSDT",
+      "timeframe": "1D",
+      "top": 2.053e-06
+    },
     "BONKUSDT-1D-bullish-2026-09-15-2026-09-18": {
       "atr": 2.555e-07,
       "bos_time": "2026-09-18",
@@ -4890,6 +4971,33 @@
       "symbol": "CHZUSDT",
       "timeframe": "1D",
       "top": 0.00899
+    },
+    "CHZUSDT-1D-bearish-2026-12-19-2027-01-01": {
+      "atr": 0.00035385000000000006,
+      "bos_time": "2027-01-01",
+      "bottom": 0.006702,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-16",
+      "id": "CHZUSDT-1D-bearish-2026-12-19-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "CHZUSDT",
+      "timeframe": "1D",
+      "top": 0.006923
     },
     "CHZUSDT-1D-bullish-2026-08-18-2026-09-21": {
       "atr": 0.0008379999999999999,
@@ -5660,6 +5768,33 @@
       "timeframe": "1D",
       "top": 0.601
     },
+    "DOTUSDT-1D-bearish-2026-12-19-2027-01-01": {
+      "atr": 0.034205000000000006,
+      "bos_time": "2027-01-01",
+      "bottom": 0.5836,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-09",
+      "id": "DOTUSDT-1D-bearish-2026-12-19-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-19",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "DOTUSDT",
+      "timeframe": "1D",
+      "top": 0.601
+    },
     "DOTUSDT-1D-bearish-2026-12-25-2026-12-29": {
       "atr": 0.03252000000000001,
       "bos_time": "2026-12-29",
@@ -5908,6 +6043,33 @@
       "symbol": "ENSUSDT",
       "timeframe": "1D",
       "top": 3.694
+    },
+    "ENSUSDT-1D-bearish-2026-12-25-2027-01-01": {
+      "atr": 0.1751,
+      "bos_time": "2027-01-01",
+      "bottom": 2.956,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "ENSUSDT-1D-bearish-2026-12-25-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-25",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "ENSUSDT",
+      "timeframe": "1D",
+      "top": 3.033
     },
     "ENSUSDT-1D-bullish-2026-08-18-2026-09-18": {
       "atr": 0.4465,
@@ -10423,6 +10585,33 @@
       "timeframe": "1D",
       "top": 2.199
     },
+    "RENDERUSDT-1D-bearish-2026-12-24-2027-01-01": {
+      "atr": 0.05740000000000003,
+      "bos_time": "2027-01-01",
+      "bottom": 1.029,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "RENDERUSDT-1D-bearish-2026-12-24-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-24",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "RENDERUSDT",
+      "timeframe": "1D",
+      "top": 1.082
+    },
     "RENDERUSDT-1D-bullish-2026-09-15-2026-09-20": {
       "atr": 0.09474999999999999,
       "bos_time": "2026-09-20",
@@ -10566,6 +10755,33 @@
       "symbol": "SANDUSDT",
       "timeframe": "1D",
       "top": 0.03441
+    },
+    "SANDUSDT-1D-bearish-2026-12-25-2027-01-01": {
+      "atr": 0.0016799999999999999,
+      "bos_time": "2027-01-01",
+      "bottom": 0.02912,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "SANDUSDT-1D-bearish-2026-12-25-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-25",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "SANDUSDT",
+      "timeframe": "1D",
+      "top": 0.02976
     },
     "SANDUSDT-1D-bullish-2026-09-15-2026-10-02": {
       "atr": 0.004083500000000001,
@@ -11997,6 +12213,34 @@
       "timeframe": "1D",
       "top": 0.03053,
       "touched_at": "2026-09-18T03:19:57.653431+00:00"
+    },
+    "SUSDT-1D-bearish-2026-12-25-2027-01-01": {
+      "atr": 0.0017990000000000007,
+      "bos_time": "2027-01-01",
+      "bottom": 0.02541,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "SUSDT-1D-bearish-2026-12-25-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-25",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "strong BOS",
+        "compact zone"
+      ],
+      "score": 5,
+      "status": "armed",
+      "symbol": "SUSDT",
+      "timeframe": "1D",
+      "top": 0.02661
     },
     "SUSDT-1D-bullish-2026-06-25-2026-09-20": {
       "atr": 0.0025765,
@@ -13856,6 +14100,33 @@
       "symbol": "XRPUSDT",
       "timeframe": "1D",
       "top": 0.9636
+    },
+    "XRPUSDT-1D-bearish-2026-12-25-2027-01-01": {
+      "atr": 0.03639999999999999,
+      "bos_time": "2027-01-01",
+      "bottom": 0.8108,
+      "created_at": "2027-01-01",
+      "direction": "bearish",
+      "fractal_time": "2026-12-22",
+      "id": "XRPUSDT-1D-bearish-2026-12-25-2027-01-01",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-25",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "status": "armed",
+      "symbol": "XRPUSDT",
+      "timeframe": "1D",
+      "top": 0.8326
     },
     "ZECUSDT-1D-bearish-2026-09-26-2026-11-10": {
       "atr": 119.22500000000002,
